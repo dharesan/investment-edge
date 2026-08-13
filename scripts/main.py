@@ -1,3 +1,4 @@
+import logging
 import sys
 from pathlib import Path
 from adobe_api.pipeline import run_pdf_directory
@@ -19,7 +20,6 @@ def main():
     except Exception as e:
         logging.exception("Fatal error: %s", e)
         sys.exit(1)
-]
 
 if __name__ == "__main__":
     main()

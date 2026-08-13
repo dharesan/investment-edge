@@ -1,1 +1,5 @@
 requests<3,>=2.32
+pdfservices-sdk>=4.2
+PyPDF2>=3.0
+openpyxl>=3.1
+streamlit>=1.36
